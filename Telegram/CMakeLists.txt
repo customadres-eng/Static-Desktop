@@ -2778,7 +2778,7 @@ endif()
 if (WIN32)
     # StaticGram: rename the produced binary to StaticGram.exe without
     # touching the CMake target name "Telegram" used throughout this file.
-    set_target_properties(Telegram PROPERTIES OUTPUT_NAME "StaticGram")
+    set_target_properties(Telegram PROPERTIES OUTPUT_NAME "XiroGram")
 
     # message(${CMAKE_GENERATOR})
     # mt.exe -manifest "${res_loc}/winrc/Telegram.manifest" "-inputresource:\"$<TARGET_FILE:Telegram>\";#1" "-outputresource:\"$<TARGET_FILE:Telegram>\";#1" >NUL

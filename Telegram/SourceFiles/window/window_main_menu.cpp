@@ -411,7 +411,7 @@ MainMenu::MainMenu(
 	parentResized();
 
 	_telegram->setMarkedText(tr::link(
-		u"StaticGram Desktop"_q,
+		u"XiroGram Desktop"_q,
 		u"https://dl.staticgram.top/"_q));
 	_telegram->setLinksTrusted();
 	// The canary version is too long for the "Version {version}" form.

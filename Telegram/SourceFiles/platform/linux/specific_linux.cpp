@@ -773,7 +773,7 @@ void start() {
 		}
 
 		// StaticGram: own app id, matches StaticGram.desktop in the AppImage.
-		return u"StaticGram"_q;
+		return u"XiroGram"_q;
 	}());
 
 	LOG(("App ID: %1").arg(QGuiApplication::desktopFileName()));

@@ -2162,7 +2162,7 @@ void Application::RegisterUrlScheme() {
 		.executable = Platform::ExecutablePathForShortcuts(),
 		.arguments = arguments,
 		.protocol = u"sg"_q,
-		.protocolName = u"StaticGram Link"_q,
+		.protocolName = u"XiroGram Link"_q,
 		.shortAppName = u"staticgram"_q,
 		.longAppName = QCoreApplication::applicationName(),
 		.displayAppName = AppName.utf16(),

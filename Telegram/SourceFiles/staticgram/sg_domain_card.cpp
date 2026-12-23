@@ -233,7 +233,7 @@ void PaintCardUnits(QPainter &p, const QString &name) {
 
 	// The ".ton домен StaticGram" line under the pill.
 	const auto caption = QString::fromUtf8(
-		".ton \xD0\xB4\xD0\xBE\xD0\xBC\xD0\xB5\xD0\xBD StaticGram");
+		".ton \xD0\xB4\xD0\xBE\xD0\xBC\xD0\xB5\xD0\xBD XiroGram");
 	auto captionSize = 44;
 	auto captionFont = UnitsFont(st::normalFont->f, captionSize, QFont::Medium);
 	while (QFontMetricsF(captionFont).horizontalAdvance(caption)

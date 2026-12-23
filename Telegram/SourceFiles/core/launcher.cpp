@@ -347,7 +347,7 @@ void Launcher::init() {
 	// StaticGram: own data dir (~/.local/share/StaticGram) and own
 	// single-instance socket, so we never share tdata with or get
 	// swallowed by an installed Telegram Desktop.
-	QApplication::setApplicationName(u"StaticGram"_q);
+	QApplication::setApplicationName(u"XiroGram"_q);
 #else // Q_OS_LINUX
 	QApplication::setApplicationName(u"TelegramDesktop"_q);
 #endif // !Q_OS_LINUX

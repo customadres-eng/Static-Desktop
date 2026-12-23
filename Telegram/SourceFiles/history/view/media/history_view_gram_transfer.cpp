@@ -947,7 +947,7 @@ void PaintRibbonBand(
 		bool hasAddress) {
 	if (item->history()->peer->isNotificationsUser()) {
 		// StaticGram: top-ups and grants come from the service account.
-		return u"StaticGram"_q;
+		return u"XiroGram"_q;
 	}
 	const auto peer = item->out() ? item->history()->peer : item->from();
 	const auto user = item->history()->owner().userLoaded(peerToUser(peer->id));

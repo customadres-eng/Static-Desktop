@@ -1,8 +1,8 @@
-#define MyAppShortName "StaticGram"
-#define MyAppName "StaticGram"
-#define MyAppPublisher "StaticGram"
+#define MyAppShortName "XiroGram"
+#define MyAppName "XiroGram"
+#define MyAppPublisher "XiroGram"
 #define MyAppURL "https://dl.staticgram.top/"
-#define MyAppExeName "StaticGram.exe"
+#define MyAppExeName "XiroGram.exe"
 #define MyAppId "2CAB6458-34FE-4FEC-A5F6-238ED753133D"
 #define CurrentYear GetDateTimeString('yyyy','','')
 
@@ -38,11 +38,11 @@ SignTool=sha256
 
 #ifndef MyOutputBaseFilename
   #if MyBuildTarget == "winarm"
-    #define MyOutputBaseFilename "tsetup-arm64." + MyAppVersionFull
+    #define MyOutputBaseFilename "xirogram-setup-arm64." + MyAppVersionFull
   #elif MyBuildTarget == "win64"
-    #define MyOutputBaseFilename "tsetup-x64." + MyAppVersionFull
+    #define MyOutputBaseFilename "xirogram-setup-x64." + MyAppVersionFull
   #else
-    #define MyOutputBaseFilename "tsetup." + MyAppVersionFull
+    #define MyOutputBaseFilename "xirogram-setup." + MyAppVersionFull
   #endif
 #endif
 OutputBaseFilename={#MyOutputBaseFilename}

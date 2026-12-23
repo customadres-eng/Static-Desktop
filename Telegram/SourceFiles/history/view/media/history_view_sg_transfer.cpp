@@ -89,7 +89,7 @@ constexpr auto kGrantPrefix = "sggrant:";
 		}
 	}
 	if (item->history()->peer->isNotificationsUser()) {
-		return u"StaticGram"_q;
+		return u"XiroGram"_q;
 	}
 	const auto peer = TransferOutgoing(item, transfer)
 		? item->history()->peer.get()

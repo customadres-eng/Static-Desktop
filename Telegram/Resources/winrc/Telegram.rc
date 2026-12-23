@@ -60,11 +60,11 @@ BEGIN
     BEGIN
         BLOCK "040904b0"
         BEGIN
-            VALUE "CompanyName", "StaticGram"
-            VALUE "FileDescription", "StaticGram"
+            VALUE "CompanyName", "XiroGram"
+            VALUE "FileDescription", "XiroGram"
             VALUE "FileVersion", "7.4.1.0"
             VALUE "LegalCopyright", "Copyright (C) 2014-2026"
-            VALUE "ProductName", "StaticGram"
+            VALUE "ProductName", "XiroGram"
             VALUE "ProductVersion", "7.4.1.0"
         END
     END

@@ -1,6 +1,6 @@
-# StaticGram Desktop
+# XiroGram Desktop
 
-Desktop client of the StaticGram network, based on
+Desktop client of the XiroGram network, based on
 [Telegram Desktop](https://github.com/telegramdesktop/tdesktop)
 (GPL-3.0 with the OpenSSL exception).
 

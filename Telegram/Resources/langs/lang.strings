@@ -315,7 +315,7 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
 "lng_flood_error" = "Too many tries. Please try again later.";
 "lng_edit_error" = "You can't edit this message.";
 "lng_error_phone_flood" = "Sorry, you have deleted and re-created your account too many times recently. Please wait for a few days before signing up again.";
-"lng_error_start_minimized_passcoded" = "You have set a local passcode, so StaticGram can't be launched minimized; it will ask you to enter your passcode before it can start working.";
+"lng_error_start_minimized_passcoded" = "You have set a local passcode, so XiroGram can't be launched minimized; it will ask you to enter your passcode before it can start working.";
 "lng_error_public_groups_denied" = "Unfortunately, you are banned from participating in public groups.\n{more_info}";
 "lng_error_cant_add_member" = "Sorry, you can't add the bot to this group. Ask a group admin to do it.";
 "lng_error_cant_add_bot" = "Sorry, this bot can't be added to groups.";
@@ -357,7 +357,7 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
 "lng_proxy_box_username" = "Username";
 "lng_proxy_box_password" = "Password";
 "lng_proxy_invalid" = "The proxy link is invalid.";
-"lng_proxy_unsupported" = "Your StaticGram version doesn't support this proxy type or the proxy link is invalid. Please update StaticGram to the latest version.";
+"lng_proxy_unsupported" = "Your XiroGram version doesn't support this proxy type or the proxy link is invalid. Please update XiroGram to the latest version.";
 "lng_proxy_incorrect_secret" = "This proxy link uses invalid **secret** parameter. Please contact the proxy provider and ask him to update MTProxy source code and configure it with a correct **secret** value. Then let him provide a new link.";
 "lng_proxy_check_ip_warning_title" = "Warning";
 "lng_proxy_check_ip_warning" = "This will expose your IP address to the admin of the proxy server.";
@@ -700,7 +700,7 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
 "lng_settings_qt_frame" = "Use Qt window frame";
 "lng_settings_auto_start" = "Launch Telegram when system starts";
 "lng_settings_start_min" = "Launch minimized";
-"lng_settings_auto_start_disabled_uwp" = "Starting with the system was disabled in Windows Settings.\n\nPlease enable StaticGram in the Startup Apps Settings.";
+"lng_settings_auto_start_disabled_uwp" = "Starting with the system was disabled in Windows Settings.\n\nPlease enable XiroGram in the Startup Apps Settings.";
 "lng_settings_restore_windows" = "Restore last opened windows";
 "lng_restore_windows_question" = "Restore windows?";
 "lng_restore_windows_restore" = "Restore";
@@ -1123,7 +1123,7 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
 "lng_theme_reverting#other" = "Reverting to the old theme in {count} seconds.";
 "lng_theme_keep_changes" = "Keep changes";
 "lng_theme_revert" = "Revert";
-"lng_theme_no_desktop" = "Sorry, this theme doesn't include a version for StaticGram.";
+"lng_theme_no_desktop" = "Sorry, this theme doesn't include a version for XiroGram.";
 "lng_theme_share" = "Share";
 "lng_theme_edit" = "Edit";
 "lng_theme_delete" = "Delete";
@@ -1212,10 +1212,10 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
 "lng_passcode_enter_first" = "Enter a passcode";
 "lng_passcode_enter_new" = "Enter new passcode";
 "lng_passcode_confirm_new" = "Re-enter new passcode";
-"lng_passcode_about" = "When a local passcode is set, a lock icon appears at the top of your chat list. Click it to lock StaticGram.\n\nNote: if you forget your local passcode, you'll need to log out of StaticGram and log in again.";
+"lng_passcode_about" = "When a local passcode is set, a lock icon appears at the top of your chat list. Click it to lock XiroGram.\n\nNote: if you forget your local passcode, you'll need to log out of XiroGram and log in again.";
 "lng_passcode_about1" = "When a local passcode is set, a lock icon appears at the top of your chat list.";
-"lng_passcode_about2" = "Click it to lock StaticGram.";
-"lng_passcode_about3" = "Note: if you forget your passcode, you'll need to log out of StaticGram and log in again.";
+"lng_passcode_about2" = "Click it to lock XiroGram.";
+"lng_passcode_about3" = "Note: if you forget your passcode, you'll need to log out of XiroGram and log in again.";
 "lng_passcode_differ" = "Passcodes are different";
 "lng_passcode_wrong" = "Wrong passcode";
 "lng_passcode_is_same" = "Passcode was not changed";
@@ -1389,7 +1389,7 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
 "lng_settings_passkeys_none_button_unsupported" = "Unsupported";
 "lng_settings_passkeys_created" = "Created {date}";
 "lng_settings_passkeys_last_used" = "Last used {date}";
-"lng_settings_passkeys_unsigned_error" = "Passkeys are not available in unsigned builds. Please use an official signed version of StaticGram.";
+"lng_settings_passkeys_unsigned_error" = "Passkeys are not available in unsigned builds. Please use an official signed version of XiroGram.";
 "lng_settings_passkey_unknown" = "Passkey";
 
 "lng_passkey_touch" = "Touch your security key";
@@ -3165,7 +3165,7 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
 "lng_cancel_edit_post_yes" = "Yes";
 "lng_cancel_edit_post_no" = "No";
 
-"lng_bot_share_location_unavailable" = "Sorry, location sharing is currently unavailable in StaticGram.";
+"lng_bot_share_location_unavailable" = "Sorry, location sharing is currently unavailable in XiroGram.";
 "lng_bot_share_phone" = "Do you want to share your phone number with this bot?";
 "lng_bot_share_phone_confirm" = "Share";
 "lng_bot_allow_write_title" = "Allow messaging";
@@ -6106,7 +6106,7 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
 "lng_theme_preview_users#one" = "{count} person is using this theme";
 "lng_theme_preview_users#other" = "{count} people are using this theme";
 
-"lng_new_version_wrap" = "StaticGram was updated to version {version}\n\n{changes}\n\nFull version history is available here:\n{link}";
+"lng_new_version_wrap" = "XiroGram was updated to version {version}\n\n{changes}\n\nFull version history is available here:\n{link}";
 "lng_new_version_minor" = "— Bug fixes and other minor improvements";
 
 "lng_menu_insert_unicode" = "Insert Unicode control character";
@@ -6499,10 +6499,10 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
 "lng_group_call_context_stop_ringing" = "Stop calling";
 "lng_group_call_remove_channel" = "Remove {channel} from the video chat and ban them?";
 "lng_group_call_remove_channel_from_channel" = "Remove {channel} from the live stream?";
-"lng_group_call_mac_access" = "StaticGram does not have access to system wide keyboard input required for Push to Talk.";
+"lng_group_call_mac_access" = "XiroGram does not have access to system wide keyboard input required for Push to Talk.";
 "lng_group_call_mac_input" = "Please allow **Input Monitoring** for Telegram in Privacy Settings.";
 "lng_group_call_mac_accessibility" = "Please allow **Accessibility** for Telegram in Privacy Settings.\n\nYou may need to restart the app.";
-"lng_group_call_mac_screencast_access" = "StaticGram does not have access to screen recording required for Screen Sharing.";
+"lng_group_call_mac_screencast_access" = "XiroGram does not have access to screen recording required for Screen Sharing.";
 "lng_group_call_mac_recording" = "Please allow **Screen Recording** for Telegram in Privacy Settings.";
 "lng_group_call_mac_settings" = "Open Settings";
 
@@ -7174,7 +7174,7 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
 "lng_terms_update_sorry" = "We're very sorry, but this means we must part ways here. Unlike others, we don't use your data for ad targeting or other commercial purposes. Telegram only stores the information it needs to function as a secure and feature-rich cloud service. You can adjust how we use your data in Privacy & Security settings.\n\nBut if you're generally not OK with Telegram's modest requirements, it won't be possible for us to provide you with this service. You can delete your account now — or look around some more and delete it later if you feel you're not happy with the way we use your data.";
 "lng_terms_decline_and_delete" = "Decline & Delete";
 "lng_terms_back" = "Back";
-"lng_terms_delete_warning" = "Warning, this will irreversibly delete your Telegram account and all the data you store in the Telegram cloud.\n\nImportant: You can Cancel now and export your data first instead of losing it. (To do this, open the latest version of StaticGram and go to Settings > Advanced > Export Telegram data.)";
+"lng_terms_delete_warning" = "Warning, this will irreversibly delete your Telegram account and all the data you store in the Telegram cloud.\n\nImportant: You can Cancel now and export your data first instead of losing it. (To do this, open the latest version of XiroGram and go to Settings > Advanced > Export Telegram data.)";
 "lng_terms_delete_now" = "Delete now";
 "lng_terms_agree_to_proceed" = "Agree and proceed to {bot}.";
 
@@ -7419,7 +7419,7 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
 "lng_language_not_found" = "Sorry, this language pack doesn't exist.";
 "lng_language_already" = "You're already using this language pack. You can change your language back at any time in Settings.";
 "lng_language_not_ready_title" = "Insufficient data";
-"lng_language_not_ready_about" = "Unfortunately, this custom language pack ({lang_name}) doesn't contain data for StaticGram. You can contribute to this language pack using the {link}.";
+"lng_language_not_ready_about" = "Unfortunately, this custom language pack ({lang_name}) doesn't contain data for XiroGram. You can contribute to this language pack using the {link}.";
 "lng_language_not_ready_link" = "translation platform";
 
 "lng_translate_box_error" = "Translate failed.";
@@ -7685,8 +7685,8 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
 
 "lng_outdated_title" = "PLEASE UPDATE YOUR OPERATING SYSTEM.";
 "lng_outdated_title_bits" = "PLEASE SWITCH TO A 64-BIT OPERATING SYSTEM.";
-"lng_outdated_soon" = "Otherwise, StaticGram will stop updating on {date}.";
-"lng_outdated_now" = "So StaticGram can update to newer versions.";
+"lng_outdated_soon" = "Otherwise, XiroGram will stop updating on {date}.";
+"lng_outdated_now" = "So XiroGram can update to newer versions.";
 
 "lng_screen_reader_bar_text" = "Telegram is working in Screen Reader mode.";
 "lng_screen_reader_bar_disable" = "Disable";
@@ -8893,7 +8893,7 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
 "lng_wallet_protection_open" = "Don't ask for passcode";
 "lng_wallet_protection_open_about" = "Anyone with access to your Telegram can spend your funds.";
 "lng_wallet_protection_open_title" = "Store without a passcode?";
-"lng_wallet_protection_open_warning_lock" = "Anyone who gains access to your unlocked StaticGram on this computer will be able to steal your wallet's funds.\n\nYou can change this later from Passcode Lock in the wallet menu.";
+"lng_wallet_protection_open_warning_lock" = "Anyone who gains access to your unlocked XiroGram on this computer will be able to steal your wallet's funds.\n\nYou can change this later from Passcode Lock in the wallet menu.";
 "lng_wallet_protection_open_warning_nolock" = "Anyone who gains access to this computer will be able to steal your wallet's funds.\n\nYou can change this later from Passcode Lock in the wallet menu.";
 "lng_wallet_protection_open_confirm" = "Store anyway";
 "lng_wallet_protection_create_about" = "This passcode protects your wallet key on this device. It does not lock Telegram until you turn that on in Settings.";
@@ -9160,9 +9160,9 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
 "lng_sg_badge_saved" = "Badge updated.";
 "lng_sg_badge_save_error" = "Couldn't update the badge: {reason}";
 "lng_sg_badge_unknown_error" = "unknown error";
-"lng_sg_badge_supporter" = "{name} supported StaticGram and received a badge.";
-"lng_sg_badge_developer" = "{name} is a StaticGram developer.";
-"lng_sg_badge_sheet_title" = "Support StaticGram";
+"lng_sg_badge_supporter" = "{name} supported XiroGram and received a badge.";
+"lng_sg_badge_developer" = "{name} is a XiroGram developer.";
+"lng_sg_badge_sheet_title" = "Support XiroGram";
 "lng_sg_badge_sheet_info" = "By supporting the project you get a unique badge next to your name that everyone can see.";
 "lng_sg_badge_step1_title" = "Choose a badge";
 "lng_sg_badge_step1_info" = "Badge — {supporter}. Custom with your own emoji and text — {custom}. Upgrade — {upgrade}.";
@@ -9320,16 +9320,16 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
 "lng_sg_money_address_explain" = "Paste a wallet address or type name.ton or @username";
 "lng_sg_money_address_valid" = "Wallet address";
 "lng_sg_money_address_domain" = "Domain name.ton";
-"lng_sg_money_address_username" = "StaticGram username";
+"lng_sg_money_address_username" = "XiroGram username";
 "lng_sg_money_external_unsupported" = "Transfers to external addresses are not available yet";
 "lng_sg_nft_collectible" = "Collectible";
 "lng_sg_nft_open" = "Open";
 "lng_sg_nft_transfer" = "Transfer";
 "lng_sg_nft_transfer_title" = "Transfer NFT";
 "lng_sg_nft_transfer_to_user" = "Transfer to a user";
-"lng_sg_nft_transfer_to_user_text" = "Send {name} to {user}? It will go to their StaticGram wallet.";
+"lng_sg_nft_transfer_to_user_text" = "Send {name} to {user}? It will go to their XiroGram wallet.";
 "lng_sg_nft_transfer_to_address" = "Send to Address";
-"lng_sg_nft_transfer_to_address_text" = "Send {name} to this address? If the address is outside StaticGram, the NFT leaves StaticGram.";
+"lng_sg_nft_transfer_to_address_text" = "Send {name} to this address? If the address is outside XiroGram, the NFT leaves XiroGram.";
 "lng_sg_nft_address_hint" = "Wallet address";
 "lng_sg_nft_send" = "Send";
 "lng_sg_nft_sent" = "NFT sent";
@@ -9341,7 +9341,7 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
 "lng_sg_nft_returned_to_profile" = "The gift is on its way back to your profile";
 "lng_sg_nft_move" = "Move";
 "lng_sg_nft_move_to_wallet" = "Move to Wallet";
-"lng_sg_nft_move_to_wallet_text" = "Move this gift to your StaticGram wallet? It becomes an NFT on the StaticGram chain.";
+"lng_sg_nft_move_to_wallet_text" = "Move this gift to your XiroGram wallet? It becomes an NFT on the XiroGram chain.";
 "lng_sg_nft_moved_to_wallet" = "Gift moved to your wallet";
 "lng_sg_nft_keep_on_profile" = "Keep showing on my profile";
 "lng_sg_nft_copy_address" = "Copy address";
@@ -9372,7 +9372,7 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
 "lng_sg_card_error_too_many" = "A card can hold up to {max} stickers.";
 "lng_sg_card_error_animated" = "Animated and video stickers can't be placed on a card.";
 "lng_sg_card_error_gift" = "One of the gifts is no longer yours.";
-"lng_sg_cards_promo_title" = "StaticGram Cards";
+"lng_sg_cards_promo_title" = "XiroGram Cards";
 "lng_sg_cards_promo_text" = "Show your GRAM and Stars balances on your profile as cards. Color them with any of your unique gifts and decorate them with gifts and stickers.";
 "lng_sg_cards_promo_button" = "Buy in @StaticGramApp";
 // p-misc: StaticGram .ton domains, support badge number / transfer, official proxies.
@@ -9392,8 +9392,8 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
 "lng_sg_dns_my_empty_hint" = "Find a free name above and buy it for GRAM";
 "lng_sg_dns_my_error" = "Could not load the domains";
 "lng_sg_dns_loading" = "Loading…";
-"lng_sg_dns_buy_text" = "The domain NFT goes to your StaticGram wallet. Paid from your GRAM balance.";
-"lng_sg_dns_buy_listed_text" = "The domain moves to your StaticGram wallet. Paid from your GRAM balance.";
+"lng_sg_dns_buy_text" = "The domain NFT goes to your XiroGram wallet. Paid from your GRAM balance.";
+"lng_sg_dns_buy_listed_text" = "The domain moves to your XiroGram wallet. Paid from your GRAM balance.";
 "lng_sg_dns_price" = "Price";
 "lng_sg_dns_balance" = "Your balance";
 "lng_sg_dns_term" = "Term";
@@ -9472,27 +9472,27 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
 "lng_sg_badge_transfer_cooldown" = "The next transfer will be available **{date}**";
 "lng_sg_badge_transfer_failed" = "Could not transfer the badge. Try again later.";
 "lng_sg_badge_transfer_has_badge" = "This account already has a badge";
-"lng_sg_badge_peer_title" = "**{name}** supports StaticGram";
+"lng_sg_badge_peer_title" = "**{name}** supports XiroGram";
 "lng_sg_badge_peer_subtitle" = "Supporters get:";
 "lng_sg_badge_perk_badge" = "Numbered badge";
-"lng_sg_badge_perk_badge_info" = "A badge with your number next to your name, everyone in StaticGram sees it.";
+"lng_sg_badge_perk_badge_info" = "A badge with your number next to your name, everyone in XiroGram sees it.";
 "lng_sg_badge_perk_builds" = "Early builds";
 "lng_sg_badge_perk_builds_info" = "A private channel with test versions before their release.";
 "lng_sg_badge_perk_regdate" = "Registration dates";
 "lng_sg_badge_perk_regdate_info" = "More precise account creation dates in profiles.";
 "lng_sg_badge_how_to_get" = "How to get";
 "lng_sg_badge_got_it" = "Got it";
-"lng_sg_proxy_official_header" = "Official StaticGram proxies";
-"lng_sg_proxy_official_info" = "They work with the StaticGram network. MTProxy servers made for other apps do not work with our server.";
+"lng_sg_proxy_official_header" = "Official XiroGram proxies";
+"lng_sg_proxy_official_info" = "They work with the XiroGram network. MTProxy servers made for other apps do not work with our server.";
 "lng_sg_proxy_official" = "Official";
-"lng_sg_proxy_not_for_sg" = "This proxy was made for another network and will most likely not work with StaticGram. Use the official StaticGram proxies or SOCKS5.";
+"lng_sg_proxy_not_for_sg" = "This proxy was made for another network and will most likely not work with XiroGram. Use the official XiroGram proxies or SOCKS5.";
 // p-misc end
 // ota
-"lng_sg_update_title" = "Update StaticGram";
-"lng_sg_update_forced_text" = "This version of StaticGram is no longer supported. Install version {version} to continue.";
+"lng_sg_update_title" = "Update XiroGram";
+"lng_sg_update_forced_text" = "This version of XiroGram is no longer supported. Install version {version} to continue.";
 "lng_sg_update_checking" = "Checking for updates…";
 "lng_sg_update_downloading" = "Downloading the update… {percent}";
-"lng_sg_update_ready" = "The update is ready. Restart StaticGram to install it.";
+"lng_sg_update_ready" = "The update is ready. Restart XiroGram to install it.";
 "lng_sg_update_failed" = "Could not download the update. Try again or download the new version from the website.";
 "lng_sg_update_manual" = "Download the new version from the website and install it.";
 "lng_sg_update_restart" = "Restart";
