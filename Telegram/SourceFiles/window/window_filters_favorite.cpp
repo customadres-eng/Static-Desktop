@@ -53,7 +53,7 @@ base::options::option<QString> FavoriteLink({
 	.id = kOptionFolderFavoriteLink,
 	.name = "Favorite folder button",
 	.description = "Favorite button at the bottom of the folders strip "
-		"that opens a sg:// or staticgram.top/ link.",
+		"that opens a sg:// or xirogram.duckdns.org/ link.",
 });
 
 enum class Category {

@@ -941,7 +941,7 @@ void EditAllowedReactionsBox(
 				tr::lng_manage_peer_reactions_paid_link([=](QString text) {
 					return tr::link(
 						text,
-						u"https://docs.staticgram.top/tos"_q);
+						u"https://docs.xirogram.duckdns.org/tos"_q);
 				}),
 				tr::marked));
 	}

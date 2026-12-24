@@ -1949,7 +1949,7 @@ auto Element::contextDependentServiceText() -> TextWithLinks {
 	}
 	const auto from = item->from();
 	const auto topicUrl = UrlClickHandler::EncodeInternalWrappedUrl(
-		u"https://staticgram.top/c/%1/%2"_q
+		u"https://xirogram.duckdns.org/c/%1/%2"_q
 			.arg(peerToChannel(peerId).bare)
 			.arg(topicRootId.bare));
 	const auto fromLink = [&](int index) {

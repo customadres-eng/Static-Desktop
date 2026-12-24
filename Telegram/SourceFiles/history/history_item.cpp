@@ -7026,7 +7026,7 @@ void HistoryItem::setServiceMessageByAction(const MTPmessageAction &action) {
 	auto prepareTopicCreate = [&](const MTPDmessageActionTopicCreate &action) {
 		auto result = PreparedServiceText();
 		const auto topicUrl = UrlClickHandler::EncodeInternalWrappedUrl(
-			u"https://staticgram.top/c/%1/%2"_q
+			u"https://xirogram.duckdns.org/c/%1/%2"_q
 				.arg(peerToChannel(_history->peer->id).bare)
 				.arg(id.bare));
 		result.text = tr::lng_action_topic_created(

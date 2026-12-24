@@ -370,7 +370,7 @@ private:
 } // namespace
 
 QString CardMediaUrl(const QString &name) {
-	return u"https://fragment.staticgram.top/api/nft/item/domain/"_q
+	return u"https://fragment.xirogram.duckdns.org/api/nft/item/domain/"_q
 		+ QString::fromLatin1(QUrl::toPercentEncoding(ShortName(name)))
 		+ u"/media.png?v=v3"_q;
 }

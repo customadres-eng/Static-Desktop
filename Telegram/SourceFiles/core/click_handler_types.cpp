@@ -146,7 +146,7 @@ constexpr auto kReminderSetToastDuration = 4 * crl::time(1000);
 		u"graph.org"_q,
 		u"telesco.pe"_q,
 		u"fragment.com"_q,
-		u"staticgram.top"_q,
+		u"xirogram.duckdns.org"_q,
 	};
 }
 

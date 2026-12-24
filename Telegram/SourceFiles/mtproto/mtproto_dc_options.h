@@ -84,7 +84,7 @@ public:
 	void addFromList(const MTPVector<MTPDcOption> &options);
 	void addFromOther(DcOptions &&options);
 
-	// StaticGram: fetch the signed TXT _cfg.staticgram.top in the
+	// StaticGram: fetch the signed TXT _cfg.xirogram.duckdns.org in the
 	// background (never blocking; DNS-over-HTTPS only, RSA signature
 	// checked) and point every regular IPv4 endpoint at the verified
 	// address, firing changed() for the affected DCs. The result is delivered on the context's thread and

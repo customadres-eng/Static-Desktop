@@ -365,7 +365,7 @@ struct EntityTags {
 	case EntityType::Phone:
 		return LinkTags(u"tel:"_q + inner.toString());
 	case EntityType::Mention:
-		return LinkTags(u"https://staticgram.top/"_q
+		return LinkTags(u"https://xirogram.duckdns.org/"_q
 			+ inner.toString().mid(inner.startsWith(QChar('@')) ? 1 : 0));
 	case EntityType::MentionName: {
 		const auto fields = TextUtilities::MentionNameDataToFields(
@@ -1014,7 +1014,7 @@ void SerializeBlock(
 	case Kind::Channel: {
 		const auto link = block.username.isEmpty()
 			? QString()
-			: u"https://staticgram.top/"_q + block.username;
+			: u"https://xirogram.duckdns.org/"_q + block.username;
 		const auto href = AnchorHref(link);
 		*out += u"<div class=\"channel\"%1>"_q.arg(
 			IdAttribute(block.anchorId));

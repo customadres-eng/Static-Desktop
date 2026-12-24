@@ -92,8 +92,8 @@ bool UpdaterIsDisabled = false;
 // its links are relative to the prefix and point to v2 packages signed
 // with our keys (Resources/update/), packages signed by Telegram fail the
 // manifest root signature check.
-constexpr auto kUpdatesPrefix = "https://dl.staticgram.top/desktop"_cs;
-constexpr auto kManualDownloadUrl = "https://dl.staticgram.top/"_cs;
+constexpr auto kUpdatesPrefix = "https://dl.xirogram.duckdns.org/desktop"_cs;
+constexpr auto kManualDownloadUrl = "https://dl.xirogram.duckdns.org/"_cs;
 
 // StaticGram: our feed is a small static file, so the checks are more
 // frequent than upstream's eight hours (a mandatory release must reach
@@ -2307,7 +2307,7 @@ void UpdateApplication() {
 #elif defined OS_MAC_STORE // OS_WIN_STORE
 			return "https://itunes.apple.com/ae/app/telegram-desktop/id946399090";
 #else // OS_WIN_STORE || OS_MAC_STORE
-			return "https://dl.staticgram.top/";
+			return "https://dl.xirogram.duckdns.org/";
 #endif // OS_WIN_STORE || OS_MAC_STORE
 		}();
 		UrlClickHandler::Open(url);

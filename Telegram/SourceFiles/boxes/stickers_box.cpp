@@ -2317,8 +2317,8 @@ void StickersBox::Inner::AddressField::correctValue(
 	auto removeFromBeginning = {
 		u"http://"_q,
 		u"https://"_q,
-		u"www.staticgram.top/"_q,
-		u"staticgram.top/"_q,
+		u"www.xirogram.duckdns.org/"_q,
+		u"xirogram.duckdns.org/"_q,
 		u"addstickers/"_q,
 	};
 	for (const auto &removePhrase : removeFromBeginning) {

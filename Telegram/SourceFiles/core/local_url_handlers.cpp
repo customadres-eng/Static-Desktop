@@ -2288,7 +2288,7 @@ QString TryConvertUrlToLocal(QString url) {
 
 	using namespace qthelp;
 	auto matchOptions = RegExOption::CaseInsensitive;
-	// StaticGram: only our own sg:// scheme and staticgram.top links are
+	// StaticGram: only our own sg:// scheme and xirogram.duckdns.org links are
 	// handled in-app. tg://, t.me, telegram.me and telegram.dog belong to
 	// Telegram and are left as-is, so they open externally.
 	auto tonsiteMatch = (url.indexOf(u".ton") >= 0)

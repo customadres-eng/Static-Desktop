@@ -19,7 +19,7 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
 namespace Ui {
 namespace {
 
-constexpr auto kUrl = "https://docs.staticgram.top/faq"_cs;
+constexpr auto kUrl = "https://docs.xirogram.duckdns.org/faq"_cs;
 
 } // namespace
 

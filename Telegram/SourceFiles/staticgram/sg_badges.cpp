@@ -36,7 +36,7 @@ constexpr auto kProfileOpenMinAge = crl::time(30 * 1000);
 constexpr auto kMaxResponseSize = qint64(16 * 1024 * 1024);
 
 [[nodiscard]] QString DefaultApiUrl() {
-	return u"https://badges.staticgram.top/api/v1/"_q;
+	return u"https://badges.xirogram.duckdns.org/api/v1/"_q;
 }
 
 [[nodiscard]] QString CachePath() {

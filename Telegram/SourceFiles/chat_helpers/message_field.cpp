@@ -601,7 +601,7 @@ auto InitMessageFieldHandlers(MessageFieldHandlersArgs &&args)
 }
 
 [[nodiscard]] bool IsGoodFactcheckUrl(QStringView url) {
-	return url.startsWith(u"staticgram.top/"_q) || url.startsWith(u"https://staticgram.top/"_q);
+	return url.startsWith(u"xirogram.duckdns.org/"_q) || url.startsWith(u"https://xirogram.duckdns.org/"_q);
 }
 
 [[nodiscard]] Fn<bool(

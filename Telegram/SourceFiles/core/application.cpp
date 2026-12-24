@@ -1376,7 +1376,7 @@ bool Application::openInternalUrl(const QString &url, QVariant context) {
 
 QString Application::changelogLink() const {
 	// StaticGram: shown in the "updated to version" notice after an update.
-	return u"https://dl.staticgram.top/"_q;
+	return u"https://dl.xirogram.duckdns.org/"_q;
 }
 
 bool Application::openCustomUrl(

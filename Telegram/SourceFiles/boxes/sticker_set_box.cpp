@@ -995,7 +995,7 @@ void StickerSetBox::updateButtons() {
 						Ui::Text::RichLangValue));
 				item->clicks(
 				) | rpl::on_next([] {
-					UrlClickHandler::Open(u"https://staticgram.top/stickers"_q);
+					UrlClickHandler::Open(u"https://xirogram.duckdns.org/stickers"_q);
 				}, item->lifetime());
 				menu->addAction(std::move(item));
 			});

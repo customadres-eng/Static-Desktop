@@ -146,7 +146,7 @@ void SendToAddress(
 [[nodiscard]] bool LooksLikeTonDomain(const QString &text);
 // Android SGChainWallet.explorerUrl: our own chain explorer.
 [[nodiscard]] inline QString ExplorerUrl(const QString &address) {
-	return u"https://fragment.staticgram.top/explorer/"_q + address;
+	return u"https://fragment.xirogram.duckdns.org/explorer/"_q + address;
 }
 // "@name", "name", "t.me/name": the username without the "@", else empty.
 [[nodiscard]] QString ParseUsername(const QString &text);
@@ -189,7 +189,7 @@ void SaveCard(
 	Fn<void()> done,
 	Fn<void(QString)> fail);
 
-// Android SGCards.openBot: the cards are bought in @StaticGramApp.
+// Android SGCards.openBot: the cards are bought in @xirograms.
 void OpenCardsPurchase(not_null<Window::SessionController*> controller);
 
 } // namespace StaticGram::Money

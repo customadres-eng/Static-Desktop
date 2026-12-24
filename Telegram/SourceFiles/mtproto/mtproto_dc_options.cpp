@@ -45,17 +45,17 @@ struct BuiltInDc {
 // real multi-DC Telegram backend. Every dc_id below points at the same
 // server. Startup never blocks on DNS: the built-in DCs are built with the
 // baked-in reserve IPs (all of them are tried in parallel by the session),
-// and the signed TXT _cfg.staticgram.top is fetched asynchronously
+// and the signed TXT _cfg.xirogram.duckdns.org is fetched asynchronously
 // afterwards via DNS-over-HTTPS (not system DNS). Only a record whose RSA
 // signature verifies against the server identity key is used (same format
 // and check as Android, see mtproto_signed_server_txt.h); unsigned A records
-// of dc.staticgram.top are never applied, so a spoofed DNS / DoH answer
+// of dc.xirogram.duckdns.org are never applied, so a spoofed DNS / DoH answer
 // cannot move the client to a foreign IP. A verified public IPv4 REPLACES
 // every regular IPv4 endpoint, including ones saved from earlier
 // dc_options, so the server can move without a client rebuild. If nothing
 // verifies, the current addresses stay; after several failed connects in a
 // row the lookup is repeated (debounced) and the reserve IPs are re-added.
-constexpr auto kStaticGramServerHost = "_cfg.staticgram.top";
+constexpr auto kStaticGramServerHost = "_cfg.xirogram.duckdns.org";
 constexpr auto kStaticGramServerPort = 2398;
 constexpr const char *kStaticGramServerFallbackIps[] = {
 	"177.3.216.102",

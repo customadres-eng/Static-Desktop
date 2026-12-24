@@ -10,7 +10,7 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
 
 // The .ton domain card (Android ui/Wallet/SGDomainCardDrawable and
 // SGTonDns.mediaUrl): the server render of a minted domain
-// (fragment.staticgram.top/api/nft/item/domain/<name>/media.png), with the
+// (fragment.xirogram.duckdns.org/api/nft/item/domain/<name>/media.png), with the
 // local vector render of the same flat card meanwhile and for the domains
 // that are not minted yet.
 namespace StaticGram::Domains {

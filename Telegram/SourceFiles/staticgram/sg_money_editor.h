@@ -18,12 +18,12 @@ namespace StaticGram::Money {
 // background is any own unique gift, stickers are own unique gifts and
 // static stickers, moved / scaled / rotated right on the card, up to
 // kMaxStickers, saved with sgcard.saveCard. Without a purchase it shows
-// the @StaticGramApp purchase prompt instead.
+// the @xirograms purchase prompt instead.
 void ShowCardEditor(
 	not_null<Window::SessionController*> controller,
 	Kind kind);
 
-// Android SGCardsActivity.buildPromo: «Купить в @StaticGramApp».
+// Android SGCardsActivity.buildPromo: «Купить в @xirograms».
 void ShowCardsPurchaseBox(not_null<Window::SessionController*> controller);
 
 } // namespace StaticGram::Money

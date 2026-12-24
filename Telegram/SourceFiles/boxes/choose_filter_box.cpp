@@ -534,7 +534,7 @@ History *HistoryFromMimeData(
 		auto text = mime->text().trimmed();
 		if (text.startsWith('@')) {
 			text = text.mid(1);
-		} else if (text.startsWith(u"https://staticgram.top/"_q)) {
+		} else if (text.startsWith(u"https://xirogram.duckdns.org/"_q)) {
 			text = text.mid(23);
 		} else {
 			return nullptr;

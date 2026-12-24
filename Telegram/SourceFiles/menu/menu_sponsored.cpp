@@ -54,7 +54,7 @@ void AboutBox(
 		SponsoredPhrases phrases,
 		const Data::SponsoredMessages::Details &details,
 		Data::SponsoredReportAction report) {
-	constexpr auto kUrl = "https://docs.staticgram.top/faq"_cs;
+	constexpr auto kUrl = "https://docs.xirogram.duckdns.org/faq"_cs;
 
 	box->setWidth(st::boxWideWidth);
 	box->setNoContentMargin(true);
@@ -309,7 +309,7 @@ void ShowReportSponsoredBox(
 		Data::SponsoredReportAction report) {
 	const auto guideLink = tr::link(
 		tr::lng_report_sponsored_reported_link(tr::now),
-		u"https://docs.staticgram.top/faq"_q);
+		u"https://docs.xirogram.duckdns.org/faq"_q);
 
 	auto performRequest = [=](
 			const auto &repeatRequest,

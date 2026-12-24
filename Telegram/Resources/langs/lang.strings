@@ -404,7 +404,7 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
 "lng_edit_caption_attach" = "Sorry, you can't attach new media while editing a message.";
 "lng_edit_caption_voice" = "Sorry, you can't edit messages when you have an unsent voice message.";
 
-"lng_intro_about" = "To register, go to the official bot @StaticGramAuthBot to get your number.";
+"lng_intro_about" = "To register, go to the official bot @xirocodebot to get your number.";
 "lng_start_msgs" = "Start Messaging";
 
 "lng_intro_next" = "Next";
@@ -429,7 +429,7 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
 "lng_intro_email_confirm_subtitle" = "Please check your email {email} (don't forget the spam folder) and enter the code we just sent you.";
 
 "lng_phone_title" = "Your Phone Number";
-"lng_phone_desc" = "Check your SMS in @StaticGramAuthBot.\nConfirm the number.";
+"lng_phone_desc" = "Check your SMS in @xirocodebot.\nConfirm the number.";
 "lng_phone_to_qr" = "Quick log in using QR code";
 "lng_country_code" = "Country Code";
 "lng_bad_country_code" = "Invalid Country Code";
@@ -956,7 +956,7 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
 
 "lng_settings_suggestion_phone_number_title" = "Is {phone} still your number?";
 "lng_settings_suggestion_phone_number_about" = "Keep your number up to date to ensure you can always log into XiroGram. {link}";
-"lng_settings_suggestion_phone_number_about_link" = "https://docs.staticgram.top/faq";
+"lng_settings_suggestion_phone_number_about_link" = "https://docs.xirogram.duckdns.org/faq";
 "lng_settings_suggestion_phone_number_change" = "Please change your phone number in the official XiroGram app on your phone as soon as possible. {emoji}";
 "lng_settings_suggestion_password_title" = "Your password";
 "lng_settings_suggestion_password_about" = "Your account is protected by 2-Step Veritifaction. Do you still remember your password?";
@@ -1351,7 +1351,7 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
 "lng_settings_ask_ok" = "Ask a Volunteer";
 "lng_settings_faq" = "XiroGram FAQ";
 "lng_settings_faq_subtitle" = "FAQ";
-"lng_settings_faq_link" = "https://docs.staticgram.top/faq";
+"lng_settings_faq_link" = "https://docs.xirogram.duckdns.org/faq";
 "lng_settings_features" = "XiroGram Features";
 "lng_settings_credits" = "My Stars";
 "lng_settings_currency" = "Gram Earnings";
@@ -1692,7 +1692,7 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
 "lng_profile_bot_settings" = "Bot Settings";
 "lng_profile_bot_help" = "Bot Help";
 "lng_profile_bot_privacy" = "Bot Privacy Policy";
-"lng_profile_bot_privacy_url" = "https://docs.staticgram.top/privacy";
+"lng_profile_bot_privacy_url" = "https://docs.xirogram.duckdns.org/privacy";
 "lng_profile_common_groups#one" = "{count} group in common";
 "lng_profile_common_groups#other" = "{count} groups in common";
 "lng_profile_similar_channels#one" = "{count} similar channel";
@@ -2162,7 +2162,7 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
 "lng_star_ref_update" = "Update Affiliate Program";
 "lng_star_ref_update_info" = "By updating an affiliate program, you agree to the {terms} of Affiliate Programs.";
 "lng_star_ref_button_link" = "terms and conditions";
-"lng_star_ref_tos_url" = "https://docs.staticgram.top/tos";
+"lng_star_ref_tos_url" = "https://docs.xirogram.duckdns.org/tos";
 "lng_star_ref_warning_title" = "Warning";
 "lng_star_ref_warning_text" = "Once you start the affiliate program, you won't be able to decrease its commission or duration. You can only increase these parameters or end the program, which will disable all previously distributed referral links.";
 "lng_star_ref_warning_change" = "This change is irreversible. You won't be able to reduce commission or duration. You can only increase these parameters or end the program, which will disable all previously shared referral links.";
@@ -3082,7 +3082,7 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
 "lng_group_invite_subscription_toast" = "To change the subscription fee, create a new invite link with a different price.";
 "lng_group_invite_subscription_about" = "Charge a subscription fee from people who join your channel via this link. {link}";
 "lng_group_invite_subscription_about_link" = "Learn more {emoji}";
-"lng_group_invite_subscription_about_url" = "https://docs.staticgram.top/tos";
+"lng_group_invite_subscription_about_url" = "https://docs.xirogram.duckdns.org/tos";
 "lng_group_invite_subscription_info_subtitle" = "Subscription fee";
 "lng_group_invite_subscription_info_title" = "{emoji} {price} / month {multiplier} {total}";
 "lng_group_invite_subscription_info_title_none" = "{emoji} {price} / month";
@@ -3391,8 +3391,8 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
 "lng_premium_double_limits_about_pins#other" = "Pin up to {count} chats in your main chat list";
 
 "lng_premium_double_limits_subtitle_links" = "Public Links";
-"lng_premium_double_limits_about_links#one" = "Reserve up to {count} staticgram.top/username link";
-"lng_premium_double_limits_about_links#other" = "Reserve up to {count} staticgram.top/username links";
+"lng_premium_double_limits_about_links#one" = "Reserve up to {count} xirogram.duckdns.org/username link";
+"lng_premium_double_limits_about_links#other" = "Reserve up to {count} xirogram.duckdns.org/username links";
 
 "lng_premium_double_limits_subtitle_gifs" = "Saved GIFs";
 "lng_premium_double_limits_about_gifs#one" = "Save up to {count} GIF in your Favorite GIFs";
@@ -3452,7 +3452,7 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
 "lng_business_button_sponsored" = "Do Not Hide Ads";
 "lng_business_about_sponsored" = "As a Premium subscriber, you don’t see any ads on XiroGram, but you can turn them on, for example, to view your own ads that you launched on the {link}";
 "lng_business_about_sponsored_link" = "XiroGram Ad Platform {emoji}";
-"lng_business_about_sponsored_url" = "https://docs.staticgram.top/faq";
+"lng_business_about_sponsored_url" = "https://docs.xirogram.duckdns.org/faq";
 
 "lng_credits_summary_title" = "XiroGram Stars";
 "lng_credits_summary_about" = "Buy Stars to unlock content and services in miniapps on XiroGram.";
@@ -3466,7 +3466,7 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
 "lng_credits_summary_options_credits#other" = "{count} Stars";
 "lng_credits_summary_options_about" = "By proceeding and purchasing Stars, you agree with the {link}.";
 "lng_credits_summary_options_about_link" = "Terms and Conditions";
-"lng_credits_summary_options_about_url" = "https://docs.staticgram.top/tos";
+"lng_credits_summary_options_about_url" = "https://docs.xirogram.duckdns.org/tos";
 "lng_credits_summary_earn_title" = "Earn Stars";
 "lng_credits_summary_earn_about" = "Distribute links to mini apps and earn a share of their revenue in Stars.";
 "lng_credits_summary_history_tab_full" = "All Transactions";
@@ -3512,7 +3512,7 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
 "lng_credits_box_out_confirm#one" = "Confirm and Pay {emoji} {count} Star";
 "lng_credits_box_out_confirm#other" = "Confirm and Pay {emoji} {count} Stars";
 "lng_credits_box_out_about" = "Review the {link} for Stars.";
-"lng_credits_box_out_about_link" = "https://docs.staticgram.top/tos";
+"lng_credits_box_out_about_link" = "https://docs.xirogram.duckdns.org/tos";
 "lng_credits_media_done_title" = "Media Unlocked";
 "lng_credits_media_done_text#one" = "**{count} Star** transferred to {chat}.";
 "lng_credits_media_done_text#other" = "**{count} Stars** transferred to {chat}.";
@@ -4715,7 +4715,7 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
 "lng_group_about_text" = "Groups can have:";
 "lng_group_about1" = "Up to 200,000 members";
 "lng_group_about2" = "Persistent chat history";
-"lng_group_about3" = "Public links such as staticgram.top/title";
+"lng_group_about3" = "Public links such as xirogram.duckdns.org/title";
 "lng_group_about4" = "Admins with different rights";
 
 "lng_switch_stickers" = "Stickers";
@@ -5516,14 +5516,14 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
 "lng_factcheck_edit_done" = "Fact check edited.";
 "lng_factcheck_remove_done" = "Fact check removed.";
 "lng_factcheck_bottom" = "This clarification was provided by a fact checking agency assigned by the department of the government of your country ({country}) responsible for combatting misinformation.";
-"lng_factcheck_links" = "Only **staticgram.top/** links are allowed.";
+"lng_factcheck_links" = "Only **xirogram.duckdns.org/** links are allowed.";
 
 "lng_paid_title" = "Paid Content";
 "lng_paid_enter_cost" = "Enter Unlock Cost";
 "lng_paid_cost_placeholder" = "Stars to Unlock";
 "lng_paid_about" = "Users will have to transfer this amount of Stars to your channel in order to view this media. {link}";
 "lng_paid_about_link" = "More about stars >";
-"lng_paid_about_link_url" = "https://docs.staticgram.top/faq";
+"lng_paid_about_link_url" = "https://docs.xirogram.duckdns.org/faq";
 "lng_paid_price" = "Unlock for {price}";
 
 "lng_paid_react_title" = "Star Reaction";
@@ -5595,7 +5595,7 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
 "lng_translate_cocoon_everyone_text" = "Any developer can use Cocoon for AI features. Learn more at {domain}.";
 "lng_translate_cocoon_everyone_domain" = "cocoon.org";
 "lng_translate_cocoon_text" = "Want to integrate Cocoon into your projects?\nReach out at {link}";
-"lng_translate_cocoon_text_link" = "staticgram.top/cocoon?direct";
+"lng_translate_cocoon_text_link" = "xirogram.duckdns.org/cocoon?direct";
 "lng_translate_cocoon_done" = "Understood";
 
 "lng_downloads_section" = "Downloads";
@@ -5749,7 +5749,7 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
 "lng_suggest_low_ton_title" = "{amount} Grams Needed";
 "lng_suggest_low_ton_text" = "You can add funds to your balance via the third-party platform Fragment.";
 "lng_suggest_low_ton_fragment" = "Add Funds via Fragment";
-"lng_suggest_low_ton_fragment_url" = "https://staticgram.top/gram-topup";
+"lng_suggest_low_ton_fragment_url" = "https://xirogram.duckdns.org/gram-topup";
 
 "lng_reply_in_another_title" = "Reply in...";
 "lng_reply_in_another_chat" = "Reply in Another Chat";
@@ -8023,7 +8023,7 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
 "lng_sponsored_title" = "What are sponsored messages?";
 "lng_sponsored_info_description1_linked" = "Unlike other apps, XiroGram never uses your private data to target ads. {link}\n\nUnlike other apps, XiroGram doesn't track whether you tapped on a sponsored message and doesn't profile you based on your activity. We also prevent external links in sponsored messages to ensure that third parties can’t spy on our users. We believe that everyone has the right to privacy, and technological platforms should respect that.\n\nXiroGram offers free and unlimited service to hundreds of millions of users, which involves significant server and traffic costs. In order to remain independent and stay true to its values, XiroGram developed a paid tool to promote messages with user privacy in mind. We welcome responsible advertisers at:";
 "lng_sponsored_info_description1_link" = "Learn more in the Privacy Policy";
-"lng_sponsored_info_description1_url" = "https://docs.staticgram.top/privacy";
+"lng_sponsored_info_description1_url" = "https://docs.xirogram.duckdns.org/privacy";
 "lng_sponsored_info_description2" = "Sponsored Messages are currently in test mode. Once they are fully launched and allow XiroGram to cover its basic costs, we will start sharing ad revenue with the owners of public channels in which sponsored messages are displayed.\n\nOnline ads should no longer be synonymous with abuse of user privacy. Let us redefine how a tech company should operate – together.";
 "lng_sponsored_info_menu" = "Advertiser info";
 "lng_sponsored_info_submenu" = "Advertiser: {text}";
@@ -8050,13 +8050,13 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
 "lng_sponsored_revenued_footer_search_description" = "Anyone can create an ad to display in search results for any query. Check out the **XiroGram Ad Platform** for details. {link}";
 "lng_sponsored_top_bar_hide" = "remove";
 
-"lng_telegram_features_url" = "https://staticgram.top/StaticGram";
+"lng_telegram_features_url" = "https://xirogram.duckdns.org/xirograms";
 
 "lng_mini_apps_disclaimer_title" = "Warning";
 "lng_mini_apps_disclaimer_text" = "You are about to use a mini app operated by an independent party **not affiliated with XiroGram**. You must agree to the Terms of Use for mini apps to continue.";
 "lng_mini_apps_disclaimer_button" = "I agree to the {link}";
 "lng_mini_apps_disclaimer_link" = "Terms of Use";
-"lng_mini_apps_tos_url" = "https://docs.staticgram.top/tos";
+"lng_mini_apps_tos_url" = "https://docs.xirogram.duckdns.org/tos";
 
 "lng_ringtones_box_title" = "Notification Sound";
 "lng_ringtones_box_cloud_subtitle" = "Choose your tone";
@@ -8432,7 +8432,7 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
 "lng_channel_earn_learn_coin_title" = "What is {emoji} TON?";
 "lng_channel_earn_learn_coin_about" = "TON is a blockchain platform and cryptocurrency that XiroGram uses for its high speed and low commissions on transactions. {link}";
 "lng_channel_earn_learn_close" = "Got it";
-"lng_channel_earn_learn_coin_link" = "https://docs.staticgram.top/faq";
+"lng_channel_earn_learn_coin_link" = "https://docs.xirogram.duckdns.org/faq";
 "lng_channel_earn_chart_top_hours" = "Ad impressions";
 "lng_channel_earn_chart_revenue" = "Ad rewards";
 "lng_channel_earn_chart_overriden_detail_credits" = "Rewards in Stars";
@@ -8451,7 +8451,7 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
 "lng_bot_earn_total" = "Total lifetime proceeds";
 "lng_bot_earn_balance_title" = "Available balance";
 "lng_bot_earn_balance_about" = "Stars from your total balance can be used for ads or withdrawn as rewards 21 days after they are earned.";
-"lng_bot_earn_balance_about_url" = "https://docs.staticgram.top/tos";
+"lng_bot_earn_balance_about_url" = "https://docs.xirogram.duckdns.org/tos";
 "lng_bot_earn_balance_button#one" = "Withdraw {emoji} {count}";
 "lng_bot_earn_balance_button#other" = "Withdraw {emoji} {count}";
 "lng_bot_earn_balance_button_all" = "Withdraw all stars";
@@ -8547,7 +8547,7 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
 "lng_popular_apps_info_title" = "Top Mini Apps";
 "lng_popular_apps_info_text" = "This catalogue ranks mini apps based on their daily revenue, measured in Stars. To be listed, developers must set their main mini apps in {bot} (as described {link}), have over **1,000** daily users, and earn a daily revenue above **1,000** Stars, based on the weekly average.";
 "lng_popular_apps_info_here" = "here";
-"lng_popular_apps_info_url" = "https://docs.staticgram.top/guide/miniapps";
+"lng_popular_apps_info_url" = "https://docs.xirogram.duckdns.org/guide/miniapps";
 "lng_popular_apps_info_confirm" = "Understood";
 
 "lng_font_box_title" = "Choose font family";
@@ -9166,7 +9166,7 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
 "lng_sg_badge_sheet_info" = "By supporting the project you get a unique badge next to your name that everyone can see.";
 "lng_sg_badge_step1_title" = "Choose a badge";
 "lng_sg_badge_step1_info" = "Badge — {supporter}. Custom with your own emoji and text — {custom}. Upgrade — {upgrade}.";
-"lng_sg_badge_step2_title" = "Pay in @StaticGramApp";
+"lng_sg_badge_step2_title" = "Pay in @xirograms";
 "lng_sg_badge_step2_info" = "SBP, Stars or TON — no need to send a confirmation.";
 "lng_sg_badge_step3_title" = "Get the badge";
 "lng_sg_badge_step3_info" = "The badge is issued automatically and is visible to everyone. A custom one can be changed in the “exteraStatic badge” settings.";
@@ -9368,13 +9368,13 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
 "lng_sg_card_no_stickers" = "No static stickers. Add sticker packs to place them on the card.";
 "lng_sg_card_save" = "Save";
 "lng_sg_card_saved" = "Card saved";
-"lng_sg_card_error_not_purchased" = "Cards are not purchased yet. Get them in @StaticGramApp.";
+"lng_sg_card_error_not_purchased" = "Cards are not purchased yet. Get them in @xirograms.";
 "lng_sg_card_error_too_many" = "A card can hold up to {max} stickers.";
 "lng_sg_card_error_animated" = "Animated and video stickers can't be placed on a card.";
 "lng_sg_card_error_gift" = "One of the gifts is no longer yours.";
 "lng_sg_cards_promo_title" = "XiroGram Cards";
 "lng_sg_cards_promo_text" = "Show your GRAM and Stars balances on your profile as cards. Color them with any of your unique gifts and decorate them with gifts and stickers.";
-"lng_sg_cards_promo_button" = "Buy in @StaticGramApp";
+"lng_sg_cards_promo_button" = "Buy in @xirograms";
 // p-misc: StaticGram .ton domains, support badge number / transfer, official proxies.
 "lng_sg_dns_title" = ".ton domains";
 "lng_sg_dns_intro" = "A short name instead of your wallet address. Paid once in GRAM, yours forever.";

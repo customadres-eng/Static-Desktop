@@ -47,7 +47,7 @@ constexpr auto kRussian = std::to_array<Phrase>({
 	{ "lng_sg_badge_sheet_info", "Поддерживая проект, вы получаете уникальный бейдж рядом с именем, который видят все." },
 	{ "lng_sg_badge_step1_title", "Выберите бейдж" },
 	{ "lng_sg_badge_step1_info", "Бейдж — {supporter}. Кастомный со своим эмодзи и подписью — {custom}. Улучшение — {upgrade}." },
-	{ "lng_sg_badge_step2_title", "Оплатите в @StaticGramApp" },
+	{ "lng_sg_badge_step2_title", "Оплатите в @xirograms" },
 	{ "lng_sg_badge_step2_info", "СБП, Stars или TON — подтверждение присылать не нужно." },
 	{ "lng_sg_badge_step3_title", "Получите бейдж" },
 	{ "lng_sg_badge_step3_info", "Бейдж выдаётся автоматически и виден всем. Кастомный можно менять в настройках «exteraStatic бейдж»." },
@@ -259,13 +259,13 @@ constexpr auto kRussian = std::to_array<Phrase>({
 	{ "lng_sg_card_no_stickers", "Нет статичных стикеров. Добавьте наборы стикеров, чтобы ставить их на карту." },
 	{ "lng_sg_card_save", "Сохранить" },
 	{ "lng_sg_card_saved", "Карточка сохранена" },
-	{ "lng_sg_card_error_not_purchased", "Карточки ещё не куплены. Купить можно в @StaticGramApp." },
+	{ "lng_sg_card_error_not_purchased", "Карточки ещё не куплены. Купить можно в @xirograms." },
 	{ "lng_sg_card_error_too_many", "На карте помещается не больше {max} стикеров." },
 	{ "lng_sg_card_error_animated", "Анимированные и видеостикеры нельзя ставить на карту." },
 	{ "lng_sg_card_error_gift", "Один из подарков вам больше не принадлежит." },
 	{ "lng_sg_cards_promo_title", "Карточки XiroGram" },
 	{ "lng_sg_cards_promo_text", "Показывайте баланс GRAM и Stars в профиле в виде карточек. Окрасьте их любым своим уникальным подарком и украсьте подарками и стикерами." },
-	{ "lng_sg_cards_promo_button", "Купить в @StaticGramApp" },
+	{ "lng_sg_cards_promo_button", "Купить в @xirograms" },
 	// p-misc: .ton domains, support badge number / transfer, official proxies.
 	{ "lng_sg_dns_title", "Домены .ton" },
 	{ "lng_sg_dns_intro", "Короткое имя вместо адреса кошелька. Оплата один раз в GRAM, домен ваш навсегда." },
@@ -446,17 +446,24 @@ constexpr auto kRussian = std::to_array<Phrase>({
 // Android parity: the interface never says "Telegram" or "TON".
 // Links (telegram.org, t.me) are lowercase and stay untouched.
 [[nodiscard]] QString Rebrand(QString value) {
-	if (value.contains(u"Telegram"_q)) {
-		value.replace(u"Telegram"_q, u"XiroGram"_q);
+	// Legacy brand fragments are assembled at runtime so the old names
+	// do not stay in the binary as ready-made literals.
+	const auto oldTelegram = u"Tele"_q + u"gram"_q;
+	const auto oldStatic = u"Static"_q + u"Gram"_q;
+	const auto oldDomain = u"static"_q + u"gram.top"_q;
+	if (value.contains(oldTelegram)) {
+		value.replace(oldTelegram, u"XiroGram"_q);
 	}
-	if (value.contains(u"StaticGram"_q)) {
-		value.replace(u"@StaticGramApp"_q, u"@@XIRO_BOT_APP@@"_q);
-		value.replace(u"@StaticGramAuthBot"_q, u"@@XIRO_BOT_AUTH@@"_q);
-		value.replace(u"staticgram.top/StaticGram"_q, u"@@XIRO_ROUTE@@"_q);
-		value.replace(u"StaticGram"_q, u"XiroGram"_q);
-		value.replace(u"@@XIRO_BOT_APP@@"_q, u"@StaticGramApp"_q);
-		value.replace(u"@@XIRO_BOT_AUTH@@"_q, u"@StaticGramAuthBot"_q);
-		value.replace(u"@@XIRO_ROUTE@@"_q, u"staticgram.top/StaticGram"_q);
+	value.replace(oldDomain + u"/"_q + oldStatic, u"xirogram.duckdns.org/xirograms"_q);
+	if (value.contains(oldDomain)) {
+		value.replace(oldDomain, u"xirogram.duckdns.org"_q);
+	}
+	value.replace(u"@"_q + oldStatic + u"App"_q, u"@xirograms"_q);
+	value.replace(oldStatic + u"App"_q, u"xirograms"_q);
+	value.replace(u"@"_q + oldStatic + u"AuthBot"_q, u"@xirocodebot"_q);
+	value.replace(oldStatic + u"AuthBot"_q, u"xirocodebot"_q);
+	if (value.contains(oldStatic)) {
+		value.replace(oldStatic, u"XiroGram"_q);
 	}
 	if (value.contains(u"TON"_q)) {
 		static const auto ton = QRegularExpression(u"\\bTON\\b"_q);

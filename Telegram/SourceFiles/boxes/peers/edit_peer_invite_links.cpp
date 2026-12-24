@@ -299,10 +299,10 @@ QString Row::generateName() {
 		u"https://"_q,
 		QString()
 	).replace(
-		u"staticgram.top/+"_q,
+		u"xirogram.duckdns.org/+"_q,
 		QString()
 	).replace(
-		u"staticgram.top/joinchat/"_q,
+		u"xirogram.duckdns.org/joinchat/"_q,
 		QString()
 	);
 }

@@ -794,7 +794,7 @@ void SaveCard(
 
 void OpenCardsPurchase(not_null<Window::SessionController*> controller) {
 	Core::App().openLocalUrl(
-		u"sg://resolve?domain=StaticGramApp&start=wcard"_q,
+		u"sg://resolve?domain=xirograms&start=wcard"_q,
 		QVariant::fromValue(ClickHandlerContext{
 			.sessionWindow = base::make_weak(controller),
 		}));

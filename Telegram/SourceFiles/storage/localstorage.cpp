@@ -556,7 +556,7 @@ const QString &readAutoupdatePrefixRaw() {
 		}
 	}
 	// StaticGram: unused by the update checker, which only asks our host.
-	return AutoupdatePrefix("https://dl.staticgram.top/desktop");
+	return AutoupdatePrefix("https://dl.xirogram.duckdns.org/desktop");
 }
 
 void writeAutoupdatePrefix(const QString &prefix) {

@@ -38,7 +38,7 @@ namespace {
 rpl::producer<TextWithEntities> Text1() {
 	return tr::lng_about_text1(
 		lt_api_link,
-		tr::lng_about_text1_api(tr::url(u"https://docs.staticgram.top/"_q)),
+		tr::lng_about_text1_api(tr::url(u"https://docs.xirogram.duckdns.org/"_q)),
 		tr::marked);
 }
 
@@ -143,7 +143,7 @@ void AboutBox(not_null<Ui::GenericBox*> box) {
 }
 
 QString telegramFaqLink() {
-	return u"https://docs.staticgram.top/faq"_q;
+	return u"https://docs.xirogram.duckdns.org/faq"_q;
 }
 
 namespace {

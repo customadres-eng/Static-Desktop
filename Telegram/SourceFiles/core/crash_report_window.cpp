@@ -486,7 +486,7 @@ LastCrashedWindow::LastCrashedWindow(
 	connect(&_saveReport, &QPushButton::clicked, [=] { saveReport(); });
 	_getApp.setText(u"GET THE LATEST OFFICIAL VERSION OF XIROGRAM"_q);
 	connect(&_getApp, &QPushButton::clicked, [=] {
-		QDesktopServices::openUrl(u"https://dl.staticgram.top/"_q);
+		QDesktopServices::openUrl(u"https://dl.xirogram.duckdns.org/"_q);
 	});
 
 	_send.setText(u"SEND CRASH REPORT"_q);

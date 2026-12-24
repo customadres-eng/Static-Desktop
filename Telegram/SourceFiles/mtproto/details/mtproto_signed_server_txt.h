@@ -15,7 +15,7 @@ namespace MTP::details {
 // StaticGram: signed server-address record, same format and check as the
 // Android client (tgnet ConnectionsManager.cpp verifyShuzaGramAttestation).
 //
-// TXT _cfg.staticgram.top = "v1:<ip>:<port>:<base64 signature>", where the
+// TXT _cfg.xirogram.duckdns.org = "v1:<ip>:<port>:<base64 signature>", where the
 // signature is RSASSA-PKCS1-v1_5 / SHA-256 over the ASCII bytes "<ip>:<port>"
 // made with the server identity key (the MTProto RSA key, fp
 // 0x857119f27ae9c9fc). The port is pinned by the client: a record naming any
