@@ -944,7 +944,7 @@
 			applyColors(data && data.colors);
 			applyChrome(data || {});
 			title.textContent = (data && data.title) || '';
-			document.title = (data && data.windowTitle) || 'Telegram';
+			document.title = (data && data.windowTitle) || 'XiroGram';
 			sameOrigin = !!(data && data.sameOrigin);
 			frameUrl = (data && data.url) || 'about:blank';
 			frameOrigin = sameOrigin ? originFromUrl(frameUrl) : '';
@@ -969,7 +969,7 @@
 				return;
 			}
 			title.textContent = (data && data.title) || '';
-			document.title = (data && data.windowTitle) || 'Telegram';
+			document.title = (data && data.windowTitle) || 'XiroGram';
 		},
 		setChrome: function(data, token) {
 			if (!isNativeToken(token)) {

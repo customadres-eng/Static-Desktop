@@ -374,9 +374,9 @@ constexpr auto kRussian = std::to_array<Phrase>({
 	{ "lng_sg_badge_how_to_get", "Как получить" },
 	{ "lng_sg_badge_got_it", "Понятно" },
 	{ "lng_sg_proxy_official_header", "Официальные прокси XiroGram" },
-	{ "lng_sg_proxy_official_info", "Работают с сетью XiroGram. Прокси из Telegram с нашим сервером не работают." },
+	{ "lng_sg_proxy_official_info", "Работают с сетью XiroGram. Сторонние прокси с нашим сервером не работают." },
 	{ "lng_sg_proxy_official", "Официальный" },
-	{ "lng_sg_proxy_not_for_sg", "Этот прокси сделан для Telegram и, скорее всего, не будет работать со XiroGram. Используйте официальные прокси XiroGram или SOCKS5." },
+	{ "lng_sg_proxy_not_for_sg", "Этот прокси сделан для другого клиента и, скорее всего, не будет работать с XiroGram. Используйте официальные прокси XiroGram или SOCKS5." },
 	// p-misc end
 	// ota
 	{ "lng_sg_update_title", "Обновите XiroGram" },
@@ -475,7 +475,7 @@ QString LangValue(ushort key, QString value) {
 		|| value != Lang::GetOriginalValue(key)) {
 		return Rebrand(std::move(value));
 	}
-	return i.value();
+	return Rebrand(i.value());
 }
 
 } // namespace StaticGram

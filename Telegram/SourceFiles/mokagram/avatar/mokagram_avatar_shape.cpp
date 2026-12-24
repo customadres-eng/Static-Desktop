@@ -30,7 +30,7 @@ int CurrentShape = 0;
 
 [[nodiscard]] const std::vector<const char*> &Names() {
 	static const auto result = std::vector<const char*>{
-		Mokagram::Lang::Tr("Как в Telegram"),
+		Mokagram::Lang::Tr("Как в XiroGram"),
 		Mokagram::Lang::Tr("Круг"),
 		Mokagram::Lang::Tr("Скруглённый квадрат"),
 		Mokagram::Lang::Tr("Суперэллипс"),

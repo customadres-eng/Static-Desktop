@@ -367,10 +367,10 @@ bool ValidateShortcut() {
 			return true;
 		}
 
-		path += u"Telegram.lnk"_q;
-		if (validateShortcutAt(path)) {
+		if (validateShortcutAt(path + u"Telegram.lnk"_q)) {
 			return true;
 		}
+		path += u"XiroGram.lnk"_q;
 	}
 
 	auto shellLink = base::WinRT::TryCreateInstance<IShellLink>(
